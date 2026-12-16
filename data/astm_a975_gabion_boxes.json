@@ -1,0 +1,20 @@
+{
+  "standard": ["ASTM A975", "EN 10223-3"],
+  "updated": "2026-12-16",
+  "source": "https://hexmeshmachine.com/en/gabion-box-calculator/",
+  "zenodo_doi": "10.5281/zenodo.25185481",
+  "gabion_units": [
+    {"type": "Gabion Box", "length_m": 2.0, "width_m": 1.0, "height_m": 1.0, "volume_m3": 2.0, "diaphragms": 1, "mesh_area_m2": 11.0, "typical_stone_tons": 3.50},
+    {"type": "Gabion Box", "length_m": 3.0, "width_m": 1.0, "height_m": 1.0, "volume_m3": 3.0, "diaphragms": 2, "mesh_area_m2": 16.0, "typical_stone_tons": 5.25},
+    {"type": "Gabion Box", "length_m": 4.0, "width_m": 1.0, "height_m": 1.0, "volume_m3": 4.0, "diaphragms": 3, "mesh_area_m2": 21.0, "typical_stone_tons": 7.00},
+    {"type": "Half-Height Gabion", "length_m": 2.0, "width_m": 1.0, "height_m": 0.5, "volume_m3": 1.0, "diaphragms": 1, "mesh_area_m2": 7.5, "typical_stone_tons": 1.75},
+    {"type": "Reno Mattress", "length_m": 6.0, "width_m": 2.0, "height_m": 0.30, "volume_m3": 3.6, "diaphragms": 5, "mesh_area_m2": 31.8, "typical_stone_tons": 6.30}
+  ],
+  "mesh_wire_specs": [
+    {"aperture_mm": "80x100", "body_wire_mm": 2.7, "selvedge_wire_mm": 3.4, "lacing_wire_mm": 2.2, "galv_unit_weight_kg_m2": 1.65},
+    {"aperture_mm": "80x100", "body_wire_mm": 3.0, "selvedge_wire_mm": 3.9, "lacing_wire_mm": 2.2, "galv_unit_weight_kg_m2": 2.05},
+    {"aperture_mm": "60x80", "body_wire_mm": 2.2, "selvedge_wire_mm": 2.7, "lacing_wire_mm": 2.2, "galv_unit_weight_kg_m2": 1.45},
+    {"aperture_mm": "60x80", "body_wire_mm": 2.7, "selvedge_wire_mm": 3.4, "lacing_wire_mm": 2.2, "galv_unit_weight_kg_m2": 2.15},
+    {"aperture_mm": "100x120", "body_wire_mm": 2.7, "selvedge_wire_mm": 3.4, "lacing_wire_mm": 2.2, "galv_unit_weight_kg_m2": 1.38}
+  ]
+}
