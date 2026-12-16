@@ -1,0 +1,16 @@
+{
+  "standard": ["ASTM C847", "ASTM C1063", "BS EN 13658-1", "BS EN 13658-2", "CSI 03 11 00"],
+  "updated": "2026-12-16",
+  "source": "https://alliedmesh.com/astm-c847-bs-en-13658-metal-lath-hy-rib-spec-guide/",
+  "metal_lath": [
+    {"profile": "Flat Diamond Mesh Lath 2.5 lb", "astm_grade_lb_yd2": 2.5, "metric_kg_m2": 1.36, "sheet_width_mm": 686, "sheet_length_mm": 2464, "sheet_area_m2": 1.67, "sheets_per_bundle": 10, "max_stud_spacing_mm": 400, "coating": "G60 (Z180) / G90 (Z275)"},
+    {"profile": "Flat Diamond Mesh Lath 3.4 lb", "astm_grade_lb_yd2": 3.4, "metric_kg_m2": 1.84, "sheet_width_mm": 686, "sheet_length_mm": 2464, "sheet_area_m2": 1.67, "sheets_per_bundle": 10, "max_stud_spacing_mm": 400, "coating": "G60 (Z180) / G90 (Z275) / SS304"},
+    {"profile": "3/8 in High Rib Lath 3.4 lb", "astm_grade_lb_yd2": 3.4, "metric_kg_m2": 1.84, "sheet_width_mm": 686, "sheet_length_mm": 2464, "sheet_area_m2": 1.67, "sheets_per_bundle": 10, "max_stud_spacing_mm": 600, "coating": "G60 (Z180) / G90 (Z275)"},
+    {"profile": "3/8 in High Rib Lath 4.0 lb", "astm_grade_lb_yd2": 4.0, "metric_kg_m2": 2.17, "sheet_width_mm": 686, "sheet_length_mm": 2464, "sheet_area_m2": 1.67, "sheets_per_bundle": 10, "max_stud_spacing_mm": 600, "coating": "G60 (Z180) / G90 (Z275)"}
+  ],
+  "hy_rib_permanent_formwork_445mm": [
+    {"sheet_thickness_mm": "0.25-0.30", "width_mm": 445, "rib_height_mm": "5-10", "unit_weight_kg_m2": 2.65, "support_spacing_pour_1m_mm": 450, "support_spacing_pour_2m_mm": 350, "support_spacing_pour_3m_mm": 300},
+    {"sheet_thickness_mm": "0.35-0.40", "width_mm": 445, "rib_height_mm": "5-10", "unit_weight_kg_m2": 3.55, "support_spacing_pour_1m_mm": 550, "support_spacing_pour_2m_mm": 450, "support_spacing_pour_3m_mm": 350},
+    {"sheet_thickness_mm": "0.45", "width_mm": 445, "rib_height_mm": "5-10", "unit_weight_kg_m2": 4.25, "support_spacing_pour_1m_mm": 600, "support_spacing_pour_2m_mm": 500, "support_spacing_pour_3m_mm": 400}
+  ]
+}
